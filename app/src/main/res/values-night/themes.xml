@@ -1,0 +1,1 @@
+<resources><style name="AppTheme" parent="android:Theme.Material.NoActionBar"><item name="android:windowActionModeOverlay">true</item><item name="android:windowBackground">#101727</item><item name="android:colorAccent">#BEB7FF</item></style></resources>
